@@ -24,3 +24,9 @@ k8s_sysctl_params:
   net.ipv4.ip_forward: "1"
   net.bridge.bridge-nf-call-iptables: "1"
   net.bridge.bridge-nf-call-ip6tables: "1"
+
+k3s_version: v1.33.5+k3s1
+k3s_kubeconfig_mode: "0644"
+k3s_disable_components:
+  - traefik
+  - servicelb
