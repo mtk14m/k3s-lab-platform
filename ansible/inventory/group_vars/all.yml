@@ -1,0 +1,12 @@
+common_timezone: Europe/Paris
+
+common_packages:
+  - curl
+  - wget
+  - vim
+  - git
+  - ufw
+  - fail2ban
+  - htop
+  - jq
+  - unzip
