@@ -10,3 +10,17 @@ common_packages:
   - htop
   - jq
   - unzip
+  - apt-transport-https
+  - software-properties-common
+  - net-tools
+  - dnsutils
+  - python3-pip
+
+k8s_kernel_modules:
+  - overlay
+  - br_netfilter
+
+k8s_sysctl_params:
+  net.ipv4.ip_forward: "1"
+  net.bridge.bridge-nf-call-iptables: "1"
+  net.bridge.bridge-nf-call-ip6tables: "1"
